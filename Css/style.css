@@ -1,0 +1,221 @@
+/* 🔹 الخلفية */
+.hero-section {
+  background: url('../image/bg-home.jpg') no-repeat center center/cover;
+  position: relative;
+  height: 90vh;
+}
+
+/* 🔹 تدرج بسيط فوق الصورة لتوضيح النص */
+.hero-section::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.4);
+}
+
+/* 🔹 النص فوق التدرج */
+.hero-section .container {
+  position: relative;
+  z-index: 2;
+}
+
+/* 🔹 Navbar أنيق */
+.navbar {
+  background: linear-gradient(135deg, #5874f1 0%, #2711b1 50%);
+  backdrop-filter: blur(10px);
+  box-shadow: 0 4px 20px rgba(38, 109, 180, 0.3);
+  transition: all 0.3s ease;
+}
+
+.navbar.scrolled {
+  background: rgba(102, 126, 234, 0.95);
+  box-shadow: 0 2px 15px rgba(0, 0, 0, 0.2);
+}
+
+.navbar-brand img {
+  height: 45px;
+  filter: brightness(0) invert(1);
+  transition: transform 0.3s ease;
+}
+
+.navbar-brand:hover img {
+  transform: scale(1.05);
+}
+
+.navbar-nav .nav-link {
+  color: rgba(255, 255, 255, 0.9) !important;
+  font-weight: 500;
+  padding: 8px 16px !important;
+  transition: all 0.3s ease;
+  position: relative;
+}
+
+.navbar-nav .nav-link::after {
+  content: '';
+  position: absolute;
+  bottom: 5px;
+  left: 16px;
+  width: 0;
+  height: 2px;
+  background: #fff;
+  transition: width 0.3s ease;
+}
+
+.navbar-nav .nav-link:hover {
+  color: #fff !important;
+  transform: translateY(-2px);
+}
+
+.navbar-nav .nav-link:hover::after {
+  width: calc(100% - 32px);
+}
+
+/* 🔹 الأزرار */
+.btn-warning {
+  background-color: #0928a4ff;
+  border: none;
+}
+
+.btn-outline-light:hover {
+  background-color: #fff;
+  color: #000;
+}
+
+
+.services-section {
+  background-color: #f9fafc;
+}
+
+/* 🟢 تنسيق الكروت */
+.service-card {
+  transition: all 0.4s ease;
+  border-radius: 12px;
+  background: #fff;
+}
+
+/* ✨ حركة عند المرور */
+.service-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+}
+
+/* 🎨 الأيقونات */
+.service-card i {
+  color: #15278fff;
+  transition: color 0.3s ease;
+}
+
+.service-card:hover i {
+  color: #181434;
+}
+
+/* 🧠 العناوين */
+.service-card .card-title {
+  color: #181434;
+  font-weight: 600;
+}
+
+/* 💬 النصوص */
+.service-card .card-text {
+  color: #6c757d;
+}
+/* الحجم العادي */
+.btn-responsive {
+  font-size: 1rem;
+  padding: 0.75rem 1.5rem;
+}
+
+/* 📱 الشاشات الصغيرة */
+@media (max-width: 576px) {
+  .btn-responsive {
+    font-size: 0.85rem;
+    padding: 0.5rem 1rem;
+  }
+}
+/* Why Choose Us */
+    .why-choose-us {
+      background: #f9fafc;
+    }
+
+    .feature-box {
+      transition: all 0.3s ease;
+      border-radius: 10px;
+    }
+
+    .feature-box:hover {
+      transform: translateY(-8px);
+      box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1);
+    }
+
+    .feature-box .icon {
+      width: 60px;
+      height: 60px;
+      background: #e3f2fd;
+      color: #1e3c72;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 28px;
+      transition: all 0.3s ease;
+    }
+
+  
+.client-card {
+  width: 100%;
+  height: 50%; 
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  border-radius: 12px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.client-card img {
+  max-height: 100%;
+  width: auto;
+  object-fit: cover;
+  transition: transform 0.3s ease;
+}
+
+.client-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+}
+
+
+    /* About Section */
+    .about-section {
+      background: #fff;
+    }
+
+    .about-section img {
+      border-radius: 15px;
+      box-shadow: 0 10px 30px rgba(30, 60, 114, 0.15);
+    }
+
+    .about-section h3 {
+      color: #1e3c72;
+      font-weight: 600;
+      position: relative;
+      padding-bottom: 10px;
+      margin-bottom: 15px;
+    }
+
+    .about-section h3::after {
+      content: '';
+      position: absolute;
+      bottom: 0;
+      left: 0;
+      width: 50px;
+      height: 3px;
+      background: #2a5298;
+    }
+
+    @media (max-width: 576px) {
+      .btn-responsive {
+        font-size: 0.85rem;
+        padding: 0.5rem 1rem;
+      }
+    }
